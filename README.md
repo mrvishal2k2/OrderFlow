@@ -1,6 +1,3 @@
 # OrderFlow
 OrderFlow - Production-Style Order Management Platform
-
-`🚧 Building OrderFlow — a production-style order management platform using Java, Spring Boot, Microservices, Kafka, PostgreSQL, Redis & more.`
-
-`Building it in public`
+- Building a real prod app here some time, keeping public to hold pow publicly.
